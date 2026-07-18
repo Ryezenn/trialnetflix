@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sat ⚡ Set NETFLIX OFFER</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: rgba(22, 24, 31, 0.85);
+      --red: #e50914;
+      --red-glow: rgba(229, 9, 20, 0.45);
+      --red-dark: #b80710;
+      --cyan: #00f0ff;
+      --text: #ffffff;
+      --text-dim: #9499a8;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      width: 370px;
+      min-height: 480px;
+      background: var(--bg);
+      background-image: 
+        radial-gradient(circle at 50% -20%, rgba(229, 9, 20, 0.25) 0%, transparent 65%),
+        radial-gradient(circle at 90% 90%, rgba(0, 240, 255, 0.08) 0%, transparent 50%);
+      font-family: 'Outfit', -apple-system, sans-serif;
+      color: var(--text);
+      overflow-x: hidden;
+      padding: 18px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(229, 9, 20, 0.15);
+      border: 1px solid rgba(229, 9, 20, 0.4);
+      color: #ff3b46;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      box-shadow: 0 0 12px rgba(229, 9, 20, 0.2);
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      background: linear-gradient(135deg, #fff 0%, #d1d5db 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 11px;
+      color: var(--text-dim);
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      margin-bottom: 16px;
+    }
+
+    .label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .input-box {
+      width: 100%;
+      background: rgba(11, 12, 16, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .input-box:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 15px var(--red-glow);
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 14px;
+      padding: 13px;
+      background: linear-gradient(135deg, #ff0f1a 0%, #b80710 100%);
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(229, 9, 20, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(229, 9, 20, 0.6);
+      background: linear-gradient(135deg, #ff2a34 0%, #d40813 100%);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .status-area {
+      display: none;
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 10px;
+      background: rgba(11, 12, 16, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+    }
+
+    .status-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      color: #cbd5e1;
+    }
+
+    .status-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 8px #f59e0b;
+      flex-shrink: 0;
+    }
+
+    .dot.success {
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+    }
+
+    .dot.error {
+      background: #ef4444;
+      box-shadow: 0 0 8px #ef4444;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-dim);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding-top: 14px;
+    }
+
+    .owner {
+      color: var(--cyan);
+      font-weight: 700;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .owner:hover {
+      color: #fff;
+    }
+
+    .owner-red {
+      color: #ff4d56;
+      font-weight: 700;
+    }
+
+    @keyframes pulse {
+      0% { opacity: 0.6; }
+      50% { opacity: 1; }
+      100% { opacity: 0.6; }
+    }
+
+    .pulsing {
+      animation: pulse 1.5s infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="badge">Sat ⚡ Set</div>
+    <h1>Script Kiddies</h1>
+    <div class="subtitle">AUTO NETFLIX 30-DAY</div>
+  </div>
+
+  <div class="card">
+    <div class="label">
+      <span>Any Temp Email Address</span>
+      <span style="color: #ff4d56; font-size: 10px;">DIRECT INJECT</span>
+    </div>
+    
+    <button id="sendBtn" class="btn">
+      <span>Wait 3 Sec</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+
+    <div id="statusBox" class="status-area">
+      <div class="status-line">
+        <div id="statusDot" class="dot pulsing"></div>
+        <span id="statusText">Initializing inject sequence...</span>
+      </div>
+      <div id="statusSub" style="color: var(--text-dim); margin-left: 15px; margin-top: 4px;"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    OWNERS: <span class="owner-blue">-</span> &amp; <span class="owner-blue">-</span><br>
+    <span style="font-size: 9px; opacity: 0.7; margin-top: 4px; display: inline-block;">100% CLEAN RESIDENTIAL BROWSER CONTEXT — NO BLOCK</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

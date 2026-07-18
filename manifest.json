@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Sat ⚡ Set NETFLIX OFFER",
+  "version": "1.0.0",
+  "description": "Premium 30-Day Netflix Trial",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sat ⚡ Set"
+  },
+  "permissions": [
+    "storage",
+    "cookies",
+    "scripting",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.netflix.com/*",
+    "http://85.115.209.225/*"
+  ]
+}
